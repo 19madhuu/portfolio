@@ -12,35 +12,35 @@ function Navbar() {
   ];
 
   return (
-    <nav className="navbar">
-  <div className="logo">Portfolio</div>
+    <nav className="navbar" style={{ display: "flex", justifyContent: "space-between", alignItems: "center", width: "100%" }}>
+      <div className="logo" style={{ position: "static", margin: 0 }}>Portfolio</div>
 
-  <div className="menu-container">
-    <button
-      className="menu-button"
-      onClick={() => setIsOpen(!isOpen)}
-      aria-label="Toggle Menu"
-    >
-      <span></span>
-      <span></span>
-      <span></span>
-    </button>
+      <div className="menu-container" style={{ position: "relative", margin: 0 }}>
+        <button
+          className="menu-button"
+          onClick={() => setIsOpen(!isOpen)}
+          aria-label="Toggle Menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
 
-    {isOpen && (
-      <div className="menu-dropdown">
-        {navLinks.map((link) => (
-          <a
-            key={link.name}
-            href={link.href}
-            onClick={() => setIsOpen(false)}
-          >
-            {link.name}
-          </a>
-        ))}
+        {isOpen && (
+          <div className="menu-dropdown">
+            {navLinks.map((link) => (
+              <a
+                key={link.name}
+                href={link.href}
+                onClick={() => setIsOpen(false)}
+              >
+                {link.name}
+              </a>
+            ))}
+          </div>
+        )}
       </div>
-    )}
-  </div>
-</nav>
+    </nav>
   );
 }
 
