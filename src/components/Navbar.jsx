@@ -13,36 +13,34 @@ function Navbar() {
 
   return (
     <nav className="navbar">
-      <div className="logo">Portfolio</div>
+  <div className="logo">Portfolio</div>
 
-      <div className="menu-container">
-        {/* Hamburger button */}
-        <button
-          className="menu-button"
-          onClick={() => setIsOpen(!isOpen)}
-          aria-label="Toggle Menu"
-        >
-          <span></span>
-          <span></span>
-          <span></span>
-        </button>
+  <div className="menu-container">
+    <button
+      className="menu-button"
+      onClick={() => setIsOpen(!isOpen)}
+      aria-label="Toggle Menu"
+    >
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
 
-        {/* Menu appears below hamburger */}
-        {isOpen && (
-          <div className="menu-dropdown">
-            {navLinks.map((link) => (
-              <a
-                key={link.name}
-                href={link.href}
-                onClick={() => setIsOpen(false)}
-              >
-                {link.name}
-              </a>
-            ))}
-          </div>
-        )}
+    {isOpen && (
+      <div className="menu-dropdown">
+        {navLinks.map((link) => (
+          <a
+            key={link.name}
+            href={link.href}
+            onClick={() => setIsOpen(false)}
+          >
+            {link.name}
+          </a>
+        ))}
       </div>
-    </nav>
+    )}
+  </div>
+</nav>
   );
 }
 

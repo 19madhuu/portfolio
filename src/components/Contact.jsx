@@ -16,6 +16,14 @@ function Contact() {
         >
           LinkedIn
         </a>
+
+        <a
+          href="https://github.com/19madhuu"
+          target="_blank"
+          rel="noreferrer"
+        >
+          Github
+        </a>
       </div>
     </section>
   );

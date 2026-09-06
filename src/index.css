@@ -88,7 +88,7 @@ body::after {
 /* Navbar */
 
 .navbar {
-  position: fixed;
+  position: absolute;
   top: 0;
   left: 0;
   width: 100%;
@@ -97,10 +97,10 @@ body::after {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  background: rgba(15, 23, 42, 0.9);
-  backdrop-filter: blur(12px);
+  background: transparent;
   z-index: 1000;
 }
+
 
 .logo {
   font-size: 24px;
@@ -111,9 +111,11 @@ body::after {
 }
 
 .menu-container {
-  position: relative;
+  position: fixed;
+  top: 16px;
+  right: 6%;
+  z-index: 2000;
 }
-
 /* Hamburger */
 
 .menu-button {
