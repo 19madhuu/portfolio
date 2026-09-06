@@ -103,7 +103,7 @@ body::after {
 
 
 .logo {
-  font-size: 24px;
+  font-size: 29px;
   font-weight: bold;
   background: linear-gradient(90deg, #60a5fa, #818cf8);
   -webkit-background-clip: text;
@@ -228,6 +228,7 @@ section:hover {
   box-shadow: 0 15px 50px rgba(0, 0, 0, 0.5);
 }
 
+
 /* =========================================
    5. BUTTONS & SOCIAL LINKS
    ========================================= */
@@ -272,6 +273,11 @@ section:hover {
   box-shadow: 0 4px 12px rgba(59, 130, 246, 0.4);
 }
 
+.contact-email {
+  font-size: 1.1rem;
+  color: #e5e7eb;
+  margin-bottom: 1rem;
+}
 /* =========================================
    6. SKILLS & PROJECTS BOXES
    ========================================= */
