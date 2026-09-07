@@ -37,10 +37,10 @@ export default function Contact() {
       </div>
 
       <div className="social-links">
-        <a href="url?id=1" target="_blank" rel="noreferrer">
+        <a href="https://www.linkedin.com/in/madhu-rajput19" target="_blank" rel="noreferrer">
           LinkedIn
         </a>
-        <a href="url?id=2" target="_blank" rel="noreferrer">
+        <a href="https://github.com/19madhuu" target="_blank" rel="noreferrer">
           Github
         </a>
       </div>
