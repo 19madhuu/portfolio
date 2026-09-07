@@ -81,105 +81,109 @@ body::after {
     transform: translate(-3%, -2%) scale(0.95) translateZ(0);
   }
 }
-
 /* =========================================
-   2. NAVIGATION BAR (FIXED ALIGNMENT)
+   2. NAVIGATION BAR
    ========================================= */
 
 .navbar {
-  position: sticky;
+  position: fixed;
   top: 0;
-  z-index: 1000;
-  background-color: rgba(15, 23, 42, 0.9);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
+  left: 0;
+  width: 100%;
+  height: 70px;
+
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 0.75rem 6%;
+
+  padding: 0 6%;
+
+  background-color: rgba(15, 23, 42, 0.9);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+
   border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-  width: 100%;
-  box-sizing: border-box;
+
+  z-index: 1000;
 }
 
 .logo {
-  position: static; /* Removes the conflicting fixed layout */
+  position: static;
+  margin: 0;
+
   font-size: 24px;
-  font-weight: bold;
+  font-weight: 600;
+
   background: linear-gradient(90deg, #60a5fa, #818cf8);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
-  margin: 0;
 }
 
 .menu-container {
-  position: relative; /* Keeps the dropdown menu anchored cleanly */
-  top: auto;
-  right: auto;
-  z-index: 2000;
+  position: relative;
   margin: 0;
+  z-index: 2000;
 }
-
-/* Hamburger */
 
 .menu-button {
   width: 40px;
   height: 40px;
+
   border: 1px solid #334155;
   border-radius: 10px;
+
   background: rgba(30, 41, 59, 0.9);
+
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
+
   gap: 4px;
   cursor: pointer;
-  transition: 0.3s;
-}
-
-.menu-button:hover {
-  background: #334155;
-  border-color: #60a5fa;
 }
 
 .menu-button span {
   width: 20px;
   height: 2px;
+
   background: #60a5fa;
   border-radius: 5px;
-  transition: 0.3s;
 }
-
-/* Dropdown */
 
 .menu-dropdown {
   position: absolute;
   top: 48px;
   right: 0;
+
   width: 190px;
   padding: 8px;
+
   background: rgba(15, 23, 42, 0.97);
   border: 1px solid #334155;
   border-radius: 14px;
+
   box-shadow: 0 15px 35px rgba(0, 0, 0, 0.35);
   backdrop-filter: blur(15px);
 }
 
 .menu-dropdown a {
   display: block;
+
   padding: 12px 15px;
+
   color: #cbd5e1;
   text-decoration: none;
+
   font-size: 15px;
   font-weight: 500;
+
   border-radius: 9px;
-  transition: 0.25s;
 }
 
 .menu-dropdown a:hover {
   color: white;
   background: rgba(59, 130, 246, 0.2);
-  transform: translateX(4px);
 }
 /* =========================================
    3. TYPOGRAPHY & HEADINGS
@@ -210,6 +214,29 @@ p {
   color: var(--text-muted);
   font-size: 1.1rem;
   margin-bottom: 1rem;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.mr-logo {
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 10px;
+  background: var(--accent-gradient);
+
+  color: white;
+  font-size: 14px;
+  font-weight: 800;
+
+  box-shadow: 0 4px 15px rgba(59, 130, 246, 0.35);
 }
 
 /* =========================================
@@ -412,34 +439,30 @@ section:hover {
    8. RESPONSIVE DESIGN (Mobile)
    ========================================= */
 @media (max-width: 768px) {
-  /* Makes the navbar compact instead of a giant column */
-  nav {
-    flex-direction: column;
-    padding: 0.8rem;
-    gap: 0.5rem;
-  }
-  
-  /* Keeps the links horizontal but lets them wrap tightly */
-  nav div {
-    flex-direction: row;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 1rem;
+
+  .navbar {
+    height: 60px;
+    padding: 0 5%;
   }
 
-  /* Shrinks the font size of the links on mobile */
-  nav a {
-    font-size: 0.85rem;
+  .logo {
+    font-size: 22px;
   }
-  
-  h1 { font-size: 2.2rem; }
-  
+
+  .menu-button {
+    width: 40px;
+    height: 40px;
+  }
+
+  h1 {
+    font-size: 2.2rem;
+  }
+
   section {
     margin: 2rem 1rem;
     padding: 1.5rem;
   }
-  
-  /* Stack the college and year on tiny screens */
+
   .college-row {
     flex-direction: column;
     align-items: flex-start;
