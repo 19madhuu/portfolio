@@ -438,6 +438,7 @@ section:hover {
 /* =========================================
    8. RESPONSIVE DESIGN (Mobile)
    ========================================= */
+
 @media (max-width: 768px) {
 
   .navbar {
@@ -461,6 +462,11 @@ section:hover {
   section {
     margin: 2rem 1rem;
     padding: 1.5rem;
+  }
+
+  /* Space below fixed navbar */
+  #hero {
+    margin-top: 90px;
   }
 
   .college-row {
