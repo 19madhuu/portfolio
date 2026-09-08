@@ -1,36 +1,49 @@
-function Projects(){
-    const projects = [
-        {
-            title: "Myntra Clone",
-            type: "Frontend",
-            technologies: "HTML5, CSS3, Javascript",
-            description: 
-            "Build a frontend clone of Myntra using HTML and CSS. Created multiple Pages like Home, Product Listing, and Product Detail. Added navigation menu, hover effects and product cart."
-        },
-        {
-            title: "Expense Tracker",
-            type: "MERN Stack",
-            technologies: "MongoDB, Express.js, React.js, Node.js",
-            description:
-            "Built a simple tracker app using the MERN stack to add, view, update and delete income and expense records"
-        }
-    ];
-    return(
-        <section id="projects">
-            <h2>Projects</h2>
+function Projects() {
+  return (
+    <section id="projects">
+      <h2 class="projects-heading">Projects</h2>
 
-            {
-                projects.map((project)=>(
-                    <div key={project.title}>
-                        <h3>{project.title}</h3>
-                        <p>{project.type}</p>
-                        <p><strong>Techonologies:</strong>{project.technologies}</p>
-                        <p>{project.description}</p>
-                    </div>
-                ))
-            }
-        </section>
-    );
+      <div className="projects-container">
+
+        <div className="project">
+          <h3>Myntra Clone</h3>
+
+          <div className="project-content">
+            <p className="project-type">Frontend</p>
+
+            <p className="project-tech">
+              <strong>Technologies:</strong> HTML5, CSS3, JavaScript
+            </p>
+
+            <p>
+              Build a frontend clone of Myntra using HTML and CSS.
+              Created multiple Pages like Home, Product Listing, and
+              Product Detail. Added navigation menu, hover effects
+              and product cart.
+            </p>
+          </div>
+        </div>
+
+        <div className="project">
+          <h3>Expense Tracker</h3>
+
+          <div className="project-content">
+            <p className="project-type">MERN Stack</p>
+
+            <p className="project-tech">
+              <strong>Technologies:</strong> MongoDB, Express.js, React.js, Node.js
+            </p>
+
+            <p>
+              Built a simple tracker app using the MERN stack to add,
+              view, update and delete income and expense records.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  );
 }
 
 export default Projects;
