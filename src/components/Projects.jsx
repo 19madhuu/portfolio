@@ -41,6 +41,23 @@ function Projects() {
           </div>
         </div>
 
+        <div className="project">
+          <h3>ThinkBoard</h3>
+
+          <div className="project-content">
+            <p className="project-type">MERN Stack</p>
+
+            <p className="project-tech">
+              <strong>Technologies:</strong> MongoDB, Express.js, React.js, Node.js
+            </p>
+
+            <p>
+              Build a Web Application where we can create notes, update them, delete them using MERN stack and also
+              i have used redis and tailwind in it.
+            </p>
+          </div>
+        </div>
+
       </div>
     </section>
   );
